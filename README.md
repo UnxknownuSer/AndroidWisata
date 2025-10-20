@@ -1,6 +1,6 @@
-# wisatpong
+# wisata
 
-Wisatpong
+Wisata
 
 ## Getting Started
 
